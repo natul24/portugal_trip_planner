@@ -2,6 +2,8 @@
 
 Welcome to the portugal trip planner to create and manage trips in Portugal. 
 
+*This project was created for the course Python for Data Analysis II | Master in Business Analytics & Data Science | IE University 2026*
+
 -----
 
 ## Project Structure 
